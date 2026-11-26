@@ -2,7 +2,7 @@
   <img alt="Anish Grover" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f3a,55:1f6feb,100:7c3aed&height=210&section=header&text=Hey%2C%20I'm%20Anish%20%F0%9F%91%8B&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Engineering%20student%20who%20builds%20AI%20for%20real%20people&descAlignY=58&descSize=17&animation=fadeIn" />
 </p>
 
-<h3 align="center">🧩 I like solving real problems. AI is the tool I use to do it.</h3>
+<h3 align="center">🧩 I like solving real problems.</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anish-grover-686741274/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
