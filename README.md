@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=36&lines=ECE+student+at+Thapar+Institute;2nd+in+India+at+Samsung+Solve+for+Tomorrow+2026;I+build+AI+apps+that+people+actually+use;Open-source+contributor+%C2%B7+mlpack+%C2%B7+PyBaMM" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=36&lines=ECE+student+at+Thapar+Institute;2nd+in+India+at+Samsung+Solve+for+Tomorrow+2026;I+build+AI+apps+that+people+actually+use;Open-source+contributor+%C2%B7+mlpack+%C2%B7+PyBaMM+%C2%B7+aeon" />
 </p>
 
 ---
@@ -27,7 +27,7 @@ So far that has meant an app that helps stroke patients recover at home, a Whats
 A few things I'm proud of:
 - **2nd out of 39,000+ entries** in Samsung Solve for Tomorrow 2026
 - **Five internships** before my third year
-- Bug fixes accepted into open-source libraries like **mlpack** and **PyBaMM**
+- Bug fixes accepted into open-source libraries like **mlpack**, **PyBaMM** and **aeon**
 
 > I don't like stopping at a demo. I want what I build to work for real people, even when the data is messy or the internet is down.
 
@@ -116,11 +116,11 @@ I find and fix bugs in open-source AI and science tools that other developers us
 
 | Project | What I fixed | Status |
 |---|---|---|
-| **mlpack** (machine learning in C++) | A memory bug when loading badly formatted data files | ✅ Merged |
-| **PyBaMM** (battery simulation) | A warning that showed the wrong names, plus small logging and docs fixes | ✅ Merged · more in review |
-| **Netflix Metaflow** (ML workflows) | Fixes that stop it from freezing or hanging in certain cases | In review |
-| **Kubeflow** (ML on Kubernetes) | Two bugs: one when training stops early, one in packaging pipeline code | In review |
-| **aeon** (time-series ML) | A crash in one of its distance calculations | In review |
+| **mlpack** (machine learning in C++) | Memory bugs when loading badly formatted data files ([#4267](https://github.com/mlpack/mlpack/pull/4267), [#4269](https://github.com/mlpack/mlpack/pull/4269)) | ✅ 2 merged · 1 in review |
+| **PyBaMM** (battery simulation) | A warning that showed the wrong names, and log messages that pointed to the wrong line ([#6062](https://github.com/pybamm-team/PyBaMM/pull/6062), [#6063](https://github.com/pybamm-team/PyBaMM/pull/6063)) | ✅ 2 merged · 3 in review |
+| **aeon** (time-series ML) | A crash in one of its distance calculations on float32 data ([#4016](https://github.com/aeon-toolkit/aeon/pull/4016)) | ✅ Merged · 1 in review |
+| **Netflix Metaflow** (ML workflows) | Fixes that stop it from freezing or hanging in certain cases | 5 in review |
+| **Kubeflow** (ML on Kubernetes) | Three bugs: one when training stops early, two in packaging pipeline code | 3 in review |
 
 ---
 
